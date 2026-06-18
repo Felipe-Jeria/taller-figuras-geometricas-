@@ -1,0 +1,27 @@
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Círculo</ion-card-title>
+  </ion-card-header>
+
+  <ion-card-content>
+    <p>El perímetro de un círculo es la longitud de la línea que forma su borde.</p>
+    
+    <div style="text-align: center; margin: 15px 0;">
+      <img src="assets/circulo.png" alt="Esquema Círculo" style="max-width: 140px; margin: 10px 0;" />
+    </div>
+
+    <ion-item>
+      <ion-input type="number" label="Radio (cm)" labelPlacement="floating" [(ngModel)]="radioInput"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" class="ion-margin-top" (click)="ejecutarCalculo()">
+      CALCULAR EL PERÍMETRO
+    </ion-button>
+
+    <div *ngIf="resultado !== null" class="ion-margin-top" style="text-align: center;">
+      <ion-text color="dark">
+        <h3>El perímetro es {{ resultado.toFixed(2) }} cm</h3>
+      </ion-text>
+    </div>
+  </ion-card-content>
+</ion-card>
